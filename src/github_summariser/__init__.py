@@ -1,0 +1,2 @@
+"""GitHub summariser API package."""
+
